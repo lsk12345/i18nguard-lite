@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 342" width="1040" height="342">
+<rect x="1" y="1" width="1038" height="340" fill="#f7f9f5" rx="20" stroke="#171b2d" stroke-width="2"/>
+<rect x="38" y="32" width="15" height="15" fill="#374df4" rx="2" stroke="none" stroke-width="2"/>
+<text x="66" y="45" font-size="16" fill="#171b2d" font-weight="700" font-family="monospace" text-anchor="start">MICKY   /   MIT</text>
+<text x="38" y="113" font-size="33" fill="#171b2d" font-weight="700" font-family="Helvetica,Arial,sans-serif" text-anchor="start">i18nGuard Lite</text>
+<text x="39" y="153" font-size="18" fill="#374df4" font-weight="700" font-family="monospace" text-anchor="start">Compare JSON locale files offline</text>
+<rect x="37" y="188" width="470" height="114" fill="#171b2d" rx="10" stroke="#171b2d" stroke-width="2"/>
+<text x="53" y="218" font-size="16" fill="#bbf779" font-weight="700" font-family="monospace" text-anchor="start">$ python3 i18nguard.py en.json es.json</text>
+<text x="53" y="247" font-size="16" fill="#fffef7" font-weight="700" font-family="monospace" text-anchor="start">/menu/hello  missing {name}</text>
+<text x="53" y="276" font-size="16" fill="#fffef7" font-weight="700" font-family="monospace" text-anchor="start">/menu/items  printf order changed</text>
+<rect x="551" y="49" width="447" height="250" fill="#171b2d" rx="14" stroke="#171b2d" stroke-width="2"/>
+<rect x="545" y="42" width="447" height="250" fill="#fff" rx="14" stroke="#171b2d" stroke-width="2"/>
+<text x="571" y="87" font-size="19" fill="#171b2d" font-weight="700" font-family="monospace" text-anchor="start">SOURCE    &quot;Hello, {name}!&quot;</text>
+<rect x="572" y="101" width="390" height="39" fill="#bbf779" rx="6" stroke="none" stroke-width="2"/>
+<text x="586" y="127" font-size="17" fill="#171b2d" font-weight="700" font-family="monospace" text-anchor="start">✓  {name} × 1</text>
+<text x="571" y="179" font-size="19" fill="#171b2d" font-weight="700" font-family="monospace" text-anchor="start">TARGET    &quot;¡Hola!&quot;</text>
+<rect x="572" y="193" width="390" height="39" fill="#ffe2c9" rx="6" stroke="none" stroke-width="2"/>
+<text x="586" y="219" font-size="17" fill="#171b2d" font-weight="700" font-family="monospace" text-anchor="start">!  Missing {name}</text>
+<text x="572" y="270" font-size="15" fill="#374df4" font-weight="700" font-family="monospace" text-anchor="start">1 ISSUE    /menu/hello</text>
+
+</svg>

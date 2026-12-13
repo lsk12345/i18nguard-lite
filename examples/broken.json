@@ -1,0 +1,4 @@
+{
+  "menu": {"hello": "¡Hola!", "items": "%d objetos para %s."},
+  "tabs": ["Inicio", "{{user}}"]
+}
